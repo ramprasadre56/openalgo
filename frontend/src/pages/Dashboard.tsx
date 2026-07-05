@@ -1,4 +1,4 @@
-import { BarChart3, BookOpen, FileText, MessageCircle, Search, Zap } from 'lucide-react'
+import { Activity, BarChart3, BookOpen, FileText, MessageCircle, Search, Zap } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Badge } from '@/components/ui/badge'
@@ -264,6 +264,16 @@ export default function Dashboard() {
       iconBg: 'bg-orange-500/20',
       iconColor: 'text-orange-500',
       borderColor: 'border-orange-500/20 hover:border-orange-500/40',
+    },
+    {
+      href: '/tracker',
+      label: 'Live Tracker',
+      description: 'Real-time watchlist & prices',
+      icon: Activity,
+      gradient: 'from-pink-500/10 to-pink-500/5 hover:from-pink-500/20 hover:to-pink-500/10',
+      iconBg: 'bg-pink-500/20',
+      iconColor: 'text-pink-500',
+      borderColor: 'border-pink-500/20 hover:border-pink-500/40',
     },
   ]
 
